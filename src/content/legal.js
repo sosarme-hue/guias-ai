@@ -14,16 +14,18 @@ export default {
     privacy: { title: 'Política de privacidad | Guias.ai', desc: 'Qué datos trata Guias.ai, para qué y cuáles son tus derechos.', h1: 'Política de privacidad', s: [
       ['Responsable', '{name}, NIF {nif}. Contacto: {email}.'],
       ['Qué datos tratamos', 'Esta web no tiene formularios que envíen datos. El formulario de consulta prepara un borrador en tu propio dispositivo y no lo transmite. Solo tratamos los datos que nos hagas llegar tú mismo por correo electrónico.'],
+      ['Estadísticas de visitas', 'Si aceptas las cookies, Google Analytics 4 registra de forma agregada las páginas que visitas, el tipo de dispositivo y la zona aproximada. Base legal: tu consentimiento, que puedes retirar en la página de cookies. Proveedor: Google Ireland Ltd.'],
       ['Para qué', 'Para responder a tu consulta y, si lo pides, preparar una propuesta. No usamos tus datos para otros fines ni los cedemos a terceros, salvo obligación legal.'],
       ['Base legal', 'Tu consentimiento al escribirnos y, si contratas un servicio, la ejecución del contrato.'],
       ['Cuánto tiempo', 'Mientras sea necesario para atender tu consulta o el servicio contratado, y después durante los plazos que exija la ley.'],
       ['Tus derechos', 'Puedes pedir acceso, rectificación, supresión, oposición, limitación y portabilidad de tus datos escribiendo a {email}. Si consideras que no se han respetado tus derechos, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).'],
       ['Guías de la red', 'Cada guía tiene su propia política de privacidad, que se aplica a las altas y formularios de esa guía.'],
     ]},
-    cookies: { title: 'Política de cookies | Guias.ai', desc: 'Esta web no instala cookies ni herramientas de análisis.', h1: 'Política de cookies', s: [
-      ['Cookies en esta web', 'Guias.ai no instala cookies ni usa herramientas de análisis o publicidad. Las fuentes y las imágenes se sirven desde el propio dominio.'],
+    cookies: { title: 'Política de cookies | Guias.ai', desc: 'Qué cookies usa Guias.ai y cómo cambiar tu elección.', h1: 'Política de cookies', change: 'Cambiar mi elección de cookies', s: [
+      ['Estadísticas de visitas', 'Usamos Google Analytics 4 para contar visitas y saber qué páginas se leen más. Solo se activa si pulsas «Aceptar» en el aviso de cookies; si lo rechazas o no eliges, no se carga nada de Google Analytics.'],
+      ['Cookies que se instalan', 'Si aceptas: _ga, que distingue visitantes de forma anónima, y _ga_<ID>, que mantiene la sesión. Las instala Google Ireland Ltd. y duran hasta 2 años. Google puede tratar los datos fuera de la UE con las garantías del Marco de Privacidad de Datos UE-EE. UU. Tu elección se guarda 6 meses en el navegador (cookie técnica ssi_consent). No usamos cookies de publicidad.'],
       ['Webs enlazadas', 'Si sales hacia una guía de la red u otra web, se aplica su propia política de cookies.'],
-      ['Cambios', 'Si en el futuro añadimos medición u otras herramientas, actualizaremos esta página y pediremos tu consentimiento cuando sea necesario.'],
+      ['Cambios', 'Si añadimos otras herramientas, actualizaremos esta página y pediremos tu consentimiento cuando sea necesario.'],
     ]},
   },
   ca: {
@@ -40,16 +42,18 @@ export default {
     privacy: { title: 'Política de privacitat | Guias.ai', desc: 'Quines dades tracta Guias.ai, per a què i quins són els teus drets.', h1: 'Política de privacitat', s: [
       ['Responsable', '{name}, NIF {nif}. Contacte: {email}.'],
       ['Quines dades tractem', 'Aquest web no té formularis que enviïn dades. El formulari de consulta prepara un esborrany al teu dispositiu i no el transmet. Només tractem les dades que ens facis arribar tu mateix per correu electrònic.'],
+      ['Estadístiques de visites', 'Si acceptes les galetes, Google Analytics 4 registra de manera agregada les pàgines que visites, el tipus de dispositiu i la zona aproximada. Base legal: el teu consentiment, que pots retirar a la pàgina de galetes. Proveïdor: Google Ireland Ltd.'],
       ['Per a què', 'Per respondre la teva consulta i, si ho demanes, preparar una proposta. No fem servir les teves dades per a altres finalitats ni les cedim a tercers, excepte per obligació legal.'],
       ['Base legal', 'El teu consentiment en escriure’ns i, si contractes un servei, l’execució del contracte.'],
       ['Quant de temps', 'Mentre sigui necessari per atendre la teva consulta o el servei contractat, i després durant els terminis que exigeixi la llei.'],
       ['Els teus drets', 'Pots demanar l’accés, la rectificació, la supressió, l’oposició, la limitació i la portabilitat de les teves dades escrivint a {email}. Si consideres que no s’han respectat els teus drets, pots reclamar davant l’Agència Espanyola de Protecció de Dades (aepd.es).'],
       ['Guies de la xarxa', 'Cada guia té la seva pròpia política de privacitat, que s’aplica a les altes i als formularis d’aquella guia.'],
     ]},
-    cookies: { title: 'Política de galetes | Guias.ai', desc: 'Aquest web no instal·la galetes ni eines d’anàlisi.', h1: 'Política de galetes', s: [
-      ['Galetes en aquest web', 'Guias.ai no instal·la galetes ni fa servir eines d’anàlisi o publicitat. Les fonts i les imatges se serveixen des del mateix domini.'],
+    cookies: { title: 'Política de galetes | Guias.ai', desc: 'Quines galetes fa servir Guias.ai i com canviar la teva elecció.', h1: 'Política de galetes', change: 'Canviar la meva elecció de galetes', s: [
+      ['Estadístiques de visites', 'Fem servir Google Analytics 4 per comptar visites i saber quines pàgines es llegeixen més. Només s’activa si prems «Acceptar» a l’avís de galetes; si el rebutges o no tries, no es carrega res de Google Analytics.'],
+      ['Galetes que s’instal·len', 'Si acceptes: _ga, que distingeix visitants de manera anònima, i _ga_<ID>, que manté la sessió. Les instal·la Google Ireland Ltd. i duren fins a 2 anys. Google pot tractar les dades fora de la UE amb les garanties del Marc de Privadesa de Dades UE-EUA. La teva elecció es desa 6 mesos al navegador (galeta tècnica ssi_consent). No fem servir galetes de publicitat.'],
       ['Webs enllaçats', 'Si surts cap a una guia de la xarxa o un altre web, s’hi aplica la seva pròpia política de galetes.'],
-      ['Canvis', 'Si en el futur hi afegim mesurament o altres eines, actualitzarem aquesta pàgina i et demanarem el consentiment quan calgui.'],
+      ['Canvis', 'Si hi afegim altres eines, actualitzarem aquesta pàgina i et demanarem el consentiment quan calgui.'],
     ]},
   },
   en: {
@@ -66,16 +70,18 @@ export default {
     privacy: { title: 'Privacy policy | Guias.ai', desc: 'What data Guias.ai processes, why, and your rights.', h1: 'Privacy policy', s: [
       ['Data controller', '{name}, tax ID (NIF) {nif}. Contact: {email}.'],
       ['What data we process', 'This website has no forms that send data. The request form prepares a draft on your own device and does not transmit it. We only process data you send us yourself by email.'],
+      ['Visit statistics', 'If you accept cookies, Google Analytics 4 records in aggregate the pages you visit, your device type and approximate area. Legal basis: your consent, which you can withdraw on the cookies page. Provider: Google Ireland Ltd.'],
       ['Why', 'To reply to your request and, if you ask, prepare a proposal. We do not use your data for anything else or share it with third parties, except where required by law.'],
       ['Legal basis', 'Your consent when you write to us and, if you order a service, the performance of the contract.'],
       ['How long', 'For as long as needed to handle your request or the service ordered, and afterwards for the periods required by law.'],
       ['Your rights', 'You can request access, rectification, erasure, objection, restriction and portability of your data by writing to {email}. If you believe your rights have not been respected, you can complain to the Spanish Data Protection Agency (aepd.es).'],
       ['Network guides', 'Each guide has its own privacy policy, which applies to listings and forms on that guide.'],
     ]},
-    cookies: { title: 'Cookie policy | Guias.ai', desc: 'This website does not set cookies or use analytics tools.', h1: 'Cookie policy', s: [
-      ['Cookies on this site', 'Guias.ai does not set cookies or use analytics or advertising tools. Fonts and images are served from this domain.'],
+    cookies: { title: 'Cookie policy | Guias.ai', desc: 'Which cookies Guias.ai uses and how to change your choice.', h1: 'Cookie policy', change: 'Change my cookie choice', s: [
+      ['Visit statistics', 'We use Google Analytics 4 to count visits and see which pages are read most. It only runs if you press «Accept» in the cookie notice; if you reject it or make no choice, nothing from Google Analytics is loaded.'],
+      ['Cookies set', 'If you accept: _ga, which tells visitors apart anonymously, and _ga_<ID>, which keeps the session. They are set by Google Ireland Ltd. and last up to 2 years. Google may process the data outside the EU under the EU-US Data Privacy Framework. Your choice is stored in your browser for 6 months (technical cookie ssi_consent). We do not use advertising cookies.'],
       ['Linked websites', 'If you leave for a network guide or another website, its own cookie policy applies.'],
-      ['Changes', 'If we add analytics or other tools in the future, we will update this page and ask for your consent where required.'],
+      ['Changes', 'If we add other tools, we will update this page and ask for your consent where required.'],
     ]},
   },
 };

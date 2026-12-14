@@ -1,6 +1,7 @@
 // Genera el sitio estático en dist/. Uso: node build.js
 import fs from 'node:fs';
 import LEGAL from './src/content/legal.js';
+import CONSENT from './src/consent.js';
 import { OWNER, SITE, PRICES, GUIDES, SERVICES, ROUTES, MOSAIC, ADD_BUSINESS_PATH, path } from './src/data.js';
 import es from './src/content/es.js';
 import ca from './src/content/ca.js';
@@ -57,6 +58,7 @@ function head(lang, key, seo, extra = {}) {
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/manrope-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/v2.css"><link rel="stylesheet" href="/assets/css/site.css">
+${CONSENT.head}
 </head>`;
 }
 
@@ -64,7 +66,8 @@ function page(lang, key, seo, body, extra) {
   const t = C[lang];
   const strings = { ...t.ui.form, noMatch: t.ui.noMatch, soon: t.ui.soon, email: SITE.email, origins: GUIDES.map(g => g.domain) };
   return `${head(lang, key, seo, extra)}<body id="top" class="p-${key}">${header(lang, key)}<main id="main">${body}</main>${footer(lang)}
-<script>window.GUIAS=${JSON.stringify(strings)}</script><script src="/assets/js/site.js" defer></script></body></html>`;
+<script>window.GUIAS=${JSON.stringify(strings)}</script><script src="/assets/js/site.js" defer></script>
+${CONSENT.banner[lang]}</body></html>`;
 }
 
 const crumbs = (lang, items) => `<nav class="crumbs" aria-label="breadcrumb"><a href="${path('home', lang)}">${C[lang].ui.breadcrumbHome}</a>${items.map(([h, l]) => h ? ` / <a href="${h}">${l}</a>` : ` / <span aria-current="page">${l}</span>`).join('')}</nav>`;
@@ -227,7 +230,7 @@ ${contactBlock(lang)}`;
 function legalPage(lang, key) {
   const L = LEGAL[lang][key];
   const fill = s => esc(s).replace(/\{name\}/g, OWNER.name).replace(/\{nif\}/g, OWNER.nif).replace(/\{site\}/g, SITE.domain).replace(/\{email\}/g, `<a href="mailto:${OWNER.email}">${OWNER.email}</a>`);
-  const body = `${pageHero(lang, LEGAL[lang].footer, L.h1, '', [[null, L.h1]])}<section class="block wrap legaltext">${L.s.map(([h, p]) => `<h2 class="h3">${esc(h)}</h2><p>${fill(p)}</p>`).join('')}</section>`;
+  const body = `${pageHero(lang, LEGAL[lang].footer, L.h1, '', [[null, L.h1]])}<section class="block wrap legaltext">${L.s.map(([h, p]) => `<h2 class="h3">${esc(h)}</h2><p>${fill(p)}</p>`).join('')}${key === 'cookies' ? `<p><button type="button" class="btn" onclick="window.ssiConsentOpen&&ssiConsentOpen()">${esc(L.change)}</button></p>` : ''}</section>`;
   return page(lang, key, { title: L.title, desc: L.desc }, body);
 }
 
