@@ -25,7 +25,7 @@ export const PRICES = {
   ads: null, multiTown: null, seo: null, ai: null, ecommerce: null, social: null, hosting: null,
 };
 
-// 15 guías: 9 activas y 6 en preparación (V2 + Cadaqués y Vilafranca, confirmadas por Alex el 13/12/2026).
+// 15 guías: 11 activas y 4 en preparación (Salou y Calafell activas desde el 14/12/2026, confirmado por Alex).
 // photo: archivo en assets/img. addPath: alta local en cada guía.
 export const GUIDES = [
   { id: 'eivissa', domain: 'eivissa.si', name: 'Eivissa', alias: 'Ibiza', status: 'live', photo: 'eivissa.webp', key: 'eivissa' },
@@ -37,11 +37,11 @@ export const GUIDES = [
   { id: 'garraf', domain: 'garraf.si', name: 'Garraf', regional: true, status: 'live', photo: 'garraf.webp', key: 'garraf' },
   { id: 'cadaques', domain: 'cadaques.si', name: 'Cadaqués', status: 'live', photo: 'cadaques.webp', key: 'cadaques' },
   { id: 'vilafranca', domain: 'vilafranca.si', name: 'Vilafranca del Penedès', alias: 'Vilafranca', status: 'live', photo: 'vilafranca.webp', key: 'vilafranca' },
+  { id: 'salou', domain: 'salou.si', name: 'Salou', alias: 'La Pineda Vila-seca', status: 'live', photo: 'salou.webp', key: 'salou' },
+  { id: 'calafell', domain: 'calafell.si', name: 'Calafell', alias: 'Segur de Calafell', status: 'live', photo: 'calafell.webp', key: 'calafell' },
   { id: 'girona', domain: 'girona.si', name: 'Girona', alias: 'Gerona', status: 'soon' },
   { id: 'tarragona', domain: 'tarragona.si', name: 'Tarragona', status: 'soon' },
-  { id: 'salou', domain: 'salou.si', name: 'Salou', status: 'soon' },
   { id: 'badalona', domain: 'badalona.si', name: 'Badalona', status: 'soon' },
-  { id: 'calafell', domain: 'calafell.si', name: 'Calafell', status: 'soon' },
   { id: 'lleida', domain: 'lleida.si', name: 'Lleida', alias: 'Lérida', status: 'soon' },
 ];
 export const ADD_BUSINESS_PATH = '/anade-tu-negocio/';

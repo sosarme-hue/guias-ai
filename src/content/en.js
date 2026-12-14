@@ -68,7 +68,7 @@ export default {
     eivissa: 'Harbour & Dalt Vila', sitges: 'Beaches & culture', vilanova: 'Markets & food',
     santcugat: 'Monastery & shops', castelldefels: 'Castle & coast', santperederibes: 'Heritage & nature',
     garraf: 'Six towns',
-  cadaques: 'Sea & whitewashed houses', vilafranca: 'Castells & wine',
+  cadaques: 'Sea & whitewashed houses', vilafranca: 'Castells & wine', salou: 'Beaches & PortAventura', calafell: 'Sea & castle',
   },
   guideAlt: {
     eivissa: 'Dalt Vila walls above Eivissa harbour',
@@ -80,12 +80,14 @@ export default {
     garraf: 'Garraf coastline by the sea',
     cadaques: 'Whitewashed houses and church of Cadaqués by the sea',
     vilafranca: 'Human towers in front of Vilafranca del Penedès town hall',
+    salou: 'Platja Llarga among the pines at Cap de Salou',
+    calafell: 'Calafell beach and seafront promenade',
   },
 
   home: {
     seo: {
       title: 'Web design and advertising in local guides | Guias.ai',
-      desc: 'Discover nine guides to Catalonia and Ibiza. List your business or get a website in three languages and local promotion.',
+      desc: 'Discover eleven guides to Catalonia and Ibiza. List your business or get a website in three languages and local promotion.',
     },
     eyebrow: 'Catalonia & Ibiza',
     h1: 'Web design and<br>advertising in<br><em>local guides.</em>',

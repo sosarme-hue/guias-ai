@@ -68,7 +68,7 @@ export default {
     eivissa: 'Port i Dalt Vila', sitges: 'Platges i cultura', vilanova: 'Mercats i gastronomia',
     santcugat: 'Monestir i comerç', castelldefels: 'Castell i litoral', santperederibes: 'Patrimoni i natura',
     garraf: 'Sis municipis',
-  cadaques: 'Mar i cases blanques', vilafranca: 'Castells i vi',
+  cadaques: 'Mar i cases blanques', vilafranca: 'Castells i vi', salou: 'Platges i PortAventura', calafell: 'Mar i castell',
   },
   guideAlt: {
     eivissa: 'Muralles de Dalt Vila sobre el port d’Eivissa',
@@ -80,12 +80,14 @@ export default {
     garraf: 'Costa del Garraf vora el mar',
     cadaques: 'Cases blanques i església de Cadaqués vora el mar',
     vilafranca: 'Castellers davant l’Ajuntament de Vilafranca del Penedès',
+    salou: 'La Platja Llarga, entre pins, al Cap de Salou',
+    calafell: 'La platja de Calafell amb el passeig marítim',
   },
 
   home: {
     seo: {
       title: 'Disseny web i publicitat en guies locals | Guias.ai',
-      desc: 'Descobreix nou guies de Catalunya i Eivissa. Afegeix el teu negoci o demana un web en tres idiomes i promoció local.',
+      desc: 'Descobreix onze guies de Catalunya i Eivissa. Afegeix el teu negoci o demana un web en tres idiomes i promoció local.',
     },
     eyebrow: 'Catalunya i Eivissa',
     h1: 'Disseny web i<br>publicitat en<br><em>guies locals.</em>',
@@ -142,7 +144,7 @@ export default {
 
   pages: {
     guides: {
-      seo: { title: 'Guies locals de Catalunya i Eivissa | Guias.ai', desc: 'Nou guies actives i sis en preparació. Troba la guia de la teva destinació i consulta comerços, llocs, agenda i serveis.' },
+      seo: { title: 'Guies locals de Catalunya i Eivissa | Guias.ai', desc: 'Onze guies actives i quatre en preparació. Troba la guia de la teva destinació i consulta comerços, llocs, agenda i serveis.' },
       h1: 'Guies locals de Catalunya i Eivissa',
       intro: 'Cada guia té el seu propi web, amb informació sobre comerços, llocs, agenda i serveis de la seva destinació. Tria la teva i obre la guia.',
       liveTitle: 'Guies actives',
