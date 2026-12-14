@@ -1,0 +1,81 @@
+// Textos legales. {name}, {nif}, {email} y {site} se sustituyen con OWNER/SITE de data.js.
+export default {
+  es: {
+    footer: 'Información legal',
+    legal: { title: 'Aviso legal | Guias.ai', desc: 'Titular, condiciones de uso y responsabilidad de la web Guias.ai.', h1: 'Aviso legal', s: [
+      ['Titular de la web', 'Esta web, {site}, es titularidad de {name}, con NIF {nif}. Puedes escribir a {email} para cualquier consulta sobre la web.'],
+      ['Objeto', 'Guias.ai presenta una red de guías locales independientes y los servicios digitales que se ofrecen a los negocios de esos destinos. La información sobre servicios y precios es orientativa y no constituye una oferta vinculante: las condiciones de cada encargo se fijan en una propuesta escrita.'],
+      ['Uso de la web', 'Puedes navegar por la web sin registrarte. Te comprometes a usarla de forma lícita y a no dañar su funcionamiento.'],
+      ['Enlaces', 'La web enlaza con las guías de la red y con otras webs. Las guías tienen sus propios textos legales, que se aplican cuando las visitas o usas sus formularios.'],
+      ['Propiedad intelectual', 'Los textos, el diseño y las fotografías de esta web pertenecen a su titular o se usan con autorización. No se pueden reproducir con fines comerciales sin permiso. Las fuentes tipográficas Inter y Manrope se usan con licencia SIL Open Font License 1.1.'],
+      ['Responsabilidad', 'Revisamos la información con cuidado, pero puede contener errores o quedar desactualizada. Si detectas un error, escríbenos a {email}.'],
+      ['Legislación aplicable', 'Esta web se rige por la legislación española.'],
+    ]},
+    privacy: { title: 'Política de privacidad | Guias.ai', desc: 'Qué datos trata Guias.ai, para qué y cuáles son tus derechos.', h1: 'Política de privacidad', s: [
+      ['Responsable', '{name}, NIF {nif}. Contacto: {email}.'],
+      ['Qué datos tratamos', 'Esta web no tiene formularios que envíen datos. El formulario de consulta prepara un borrador en tu propio dispositivo y no lo transmite. Solo tratamos los datos que nos hagas llegar tú mismo por correo electrónico.'],
+      ['Para qué', 'Para responder a tu consulta y, si lo pides, preparar una propuesta. No usamos tus datos para otros fines ni los cedemos a terceros, salvo obligación legal.'],
+      ['Base legal', 'Tu consentimiento al escribirnos y, si contratas un servicio, la ejecución del contrato.'],
+      ['Cuánto tiempo', 'Mientras sea necesario para atender tu consulta o el servicio contratado, y después durante los plazos que exija la ley.'],
+      ['Tus derechos', 'Puedes pedir acceso, rectificación, supresión, oposición, limitación y portabilidad de tus datos escribiendo a {email}. Si consideras que no se han respetado tus derechos, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).'],
+      ['Guías de la red', 'Cada guía tiene su propia política de privacidad, que se aplica a las altas y formularios de esa guía.'],
+    ]},
+    cookies: { title: 'Política de cookies | Guias.ai', desc: 'Esta web no instala cookies ni herramientas de análisis.', h1: 'Política de cookies', s: [
+      ['Cookies en esta web', 'Guias.ai no instala cookies ni usa herramientas de análisis o publicidad. Las fuentes y las imágenes se sirven desde el propio dominio.'],
+      ['Webs enlazadas', 'Si sales hacia una guía de la red u otra web, se aplica su propia política de cookies.'],
+      ['Cambios', 'Si en el futuro añadimos medición u otras herramientas, actualizaremos esta página y pediremos tu consentimiento cuando sea necesario.'],
+    ]},
+  },
+  ca: {
+    footer: 'Informació legal',
+    legal: { title: 'Avís legal | Guias.ai', desc: 'Titular, condicions d’ús i responsabilitat del web Guias.ai.', h1: 'Avís legal', s: [
+      ['Titular del web', 'Aquest web, {site}, és titularitat de {name}, amb NIF {nif}. Pots escriure a {email} per a qualsevol consulta sobre el web.'],
+      ['Objecte', 'Guias.ai presenta una xarxa de guies locals independents i els serveis digitals que s’ofereixen als negocis d’aquestes destinacions. La informació sobre serveis i preus és orientativa i no constitueix una oferta vinculant: les condicions de cada encàrrec es fixen en una proposta escrita.'],
+      ['Ús del web', 'Pots navegar pel web sense registrar-te. Et comprometes a fer-ne un ús lícit i a no perjudicar-ne el funcionament.'],
+      ['Enllaços', 'El web enllaça amb les guies de la xarxa i amb altres webs. Les guies tenen els seus propis textos legals, que s’apliquen quan les visites o en fas servir els formularis.'],
+      ['Propietat intel·lectual', 'Els textos, el disseny i les fotografies d’aquest web pertanyen al seu titular o s’utilitzen amb autorització. No es poden reproduir amb finalitats comercials sense permís. Les fonts tipogràfiques Inter i Manrope s’utilitzen amb llicència SIL Open Font License 1.1.'],
+      ['Responsabilitat', 'Revisem la informació amb cura, però pot contenir errors o quedar desactualitzada. Si detectes un error, escriu-nos a {email}.'],
+      ['Legislació aplicable', 'Aquest web es regeix per la legislació espanyola.'],
+    ]},
+    privacy: { title: 'Política de privacitat | Guias.ai', desc: 'Quines dades tracta Guias.ai, per a què i quins són els teus drets.', h1: 'Política de privacitat', s: [
+      ['Responsable', '{name}, NIF {nif}. Contacte: {email}.'],
+      ['Quines dades tractem', 'Aquest web no té formularis que enviïn dades. El formulari de consulta prepara un esborrany al teu dispositiu i no el transmet. Només tractem les dades que ens facis arribar tu mateix per correu electrònic.'],
+      ['Per a què', 'Per respondre la teva consulta i, si ho demanes, preparar una proposta. No fem servir les teves dades per a altres finalitats ni les cedim a tercers, excepte per obligació legal.'],
+      ['Base legal', 'El teu consentiment en escriure’ns i, si contractes un servei, l’execució del contracte.'],
+      ['Quant de temps', 'Mentre sigui necessari per atendre la teva consulta o el servei contractat, i després durant els terminis que exigeixi la llei.'],
+      ['Els teus drets', 'Pots demanar l’accés, la rectificació, la supressió, l’oposició, la limitació i la portabilitat de les teves dades escrivint a {email}. Si consideres que no s’han respectat els teus drets, pots reclamar davant l’Agència Espanyola de Protecció de Dades (aepd.es).'],
+      ['Guies de la xarxa', 'Cada guia té la seva pròpia política de privacitat, que s’aplica a les altes i als formularis d’aquella guia.'],
+    ]},
+    cookies: { title: 'Política de galetes | Guias.ai', desc: 'Aquest web no instal·la galetes ni eines d’anàlisi.', h1: 'Política de galetes', s: [
+      ['Galetes en aquest web', 'Guias.ai no instal·la galetes ni fa servir eines d’anàlisi o publicitat. Les fonts i les imatges se serveixen des del mateix domini.'],
+      ['Webs enllaçats', 'Si surts cap a una guia de la xarxa o un altre web, s’hi aplica la seva pròpia política de galetes.'],
+      ['Canvis', 'Si en el futur hi afegim mesurament o altres eines, actualitzarem aquesta pàgina i et demanarem el consentiment quan calgui.'],
+    ]},
+  },
+  en: {
+    footer: 'Legal information',
+    legal: { title: 'Legal notice | Guias.ai', desc: 'Owner, terms of use and liability for the Guias.ai website.', h1: 'Legal notice', s: [
+      ['Website owner', 'This website, {site}, is owned by {name}, tax ID (NIF) {nif}. You can write to {email} with any question about the site.'],
+      ['Purpose', 'Guias.ai presents a network of independent local guides and the digital services offered to businesses in those destinations. Information on services and prices is indicative and is not a binding offer: the terms of each job are set out in a written proposal.'],
+      ['Use of the website', 'You can browse the site without registering. You agree to use it lawfully and not to interfere with how it works.'],
+      ['Links', 'The site links to the network’s guides and to other websites. Each guide has its own legal terms, which apply when you visit it or use its forms.'],
+      ['Intellectual property', 'The text, design and photographs on this site belong to its owner or are used with permission. They may not be reproduced for commercial purposes without consent. The Inter and Manrope typefaces are used under the SIL Open Font License 1.1.'],
+      ['Liability', 'We check the information carefully, but it may contain errors or become outdated. If you spot an error, please write to {email}.'],
+      ['Governing law', 'This website is governed by Spanish law.'],
+    ]},
+    privacy: { title: 'Privacy policy | Guias.ai', desc: 'What data Guias.ai processes, why, and your rights.', h1: 'Privacy policy', s: [
+      ['Data controller', '{name}, tax ID (NIF) {nif}. Contact: {email}.'],
+      ['What data we process', 'This website has no forms that send data. The request form prepares a draft on your own device and does not transmit it. We only process data you send us yourself by email.'],
+      ['Why', 'To reply to your request and, if you ask, prepare a proposal. We do not use your data for anything else or share it with third parties, except where required by law.'],
+      ['Legal basis', 'Your consent when you write to us and, if you order a service, the performance of the contract.'],
+      ['How long', 'For as long as needed to handle your request or the service ordered, and afterwards for the periods required by law.'],
+      ['Your rights', 'You can request access, rectification, erasure, objection, restriction and portability of your data by writing to {email}. If you believe your rights have not been respected, you can complain to the Spanish Data Protection Agency (aepd.es).'],
+      ['Network guides', 'Each guide has its own privacy policy, which applies to listings and forms on that guide.'],
+    ]},
+    cookies: { title: 'Cookie policy | Guias.ai', desc: 'This website does not set cookies or use analytics tools.', h1: 'Cookie policy', s: [
+      ['Cookies on this site', 'Guias.ai does not set cookies or use analytics or advertising tools. Fonts and images are served from this domain.'],
+      ['Linked websites', 'If you leave for a network guide or another website, its own cookie policy applies.'],
+      ['Changes', 'If we add analytics or other tools in the future, we will update this page and ask for your consent where required.'],
+    ]},
+  },
+};
