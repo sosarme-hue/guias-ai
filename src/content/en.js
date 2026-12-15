@@ -41,7 +41,7 @@ export default {
     footerNetwork: 'Our network includes guides to these destinations. They are not official town council websites.',
     footerCols: { guides: 'Guides', services: 'Services', company: 'Guias.ai' },
     footerFaq: 'FAQ',
-    rights: 'Independent local guide network',
+    rights: 'All rights reserved',
     form: {
       title: 'Prepare your request',
       service: 'Service',

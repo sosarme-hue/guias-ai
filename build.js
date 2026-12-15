@@ -43,7 +43,7 @@ function footer(lang) {
 ${col(u.footerCols.guides, [[path('guides', lang), u.nav.guides], ...live.map(g => [`https://${g.domain}/`, g.domain]), [path('add', lang), u.add]])}
 ${col(u.footerCols.services, [...SERVICES.map(s => [path(SERVICE_ROUTE[s.id], lang), t.services[s.id].name]), [path('services', lang), u.allServices]])}
 ${col(u.footerCols.company, [[path('pricing', lang), u.nav.pricing], [path('projects', lang), u.nav.projects], [path('about', lang), t.pages.about.h1], [path('home', lang, '#preguntas'), u.footerFaq], [path('contact', lang), t.pages.contact.h1], [`mailto:${SITE.email}`, SITE.email]])}
-</div><div class="bar legal"><small>© ${new Date().getFullYear()} Guias.ai · ${u.rights}</small><nav class="legalnav" aria-label="${LEGAL[lang].footer}">${['legal', 'privacy', 'cookies'].map(k => `<a href="${path(k, lang)}">${LEGAL[lang][k].h1}</a>`).join('')}</nav><a class="link" href="#top">${u.backTop} ↑</a></div></div></footer>
+</div><div class="bar legal"><small>© 2026 Alejandro Rosàs Navarro · ${u.rights}</small><nav class="legalnav" aria-label="${LEGAL[lang].footer}">${['legal', 'privacy', 'cookies'].map(k => `<a href="${path(k, lang)}">${LEGAL[lang][k].h1}</a>`).join('')}</nav><a class="link" href="#top">${u.backTop} ↑</a></div></div></footer>
 <dialog id="list" aria-labelledby="listTitle"><div class="bar"><h2 id="listTitle" class="h3">${u.chooseGuide}</h2><button type="button" class="x" data-close aria-label="${u.close}">×</button></div><p>${u.chooseGuideNote}</p>${live.map(g => `<a href="https://${g.domain}${ADD_BUSINESS_PATH}" data-ev="listing_start" data-guide="${g.domain}"><span>${g.name}</span><small>${g.domain}</small></a>`).join('')}</dialog>`;
 }
 

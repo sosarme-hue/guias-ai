@@ -41,7 +41,7 @@ export default {
     footerNetwork: 'Esta red incluye guías de estos destinos. No son portales oficiales de los ayuntamientos.',
     footerCols: { guides: 'Guías', services: 'Servicios', company: 'Guias.ai' },
     footerFaq: 'Preguntas frecuentes',
-    rights: 'Red independiente de guías locales',
+    rights: 'Todos los derechos reservados',
     form: {
       title: 'Prepara tu consulta',
       service: 'Servicio',

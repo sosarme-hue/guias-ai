@@ -41,7 +41,7 @@ export default {
     footerNetwork: 'La xarxa inclou guies d’aquestes destinacions. No són portals oficials dels ajuntaments.',
     footerCols: { guides: 'Guies', services: 'Serveis', company: 'Guias.ai' },
     footerFaq: 'Preguntes freqüents',
-    rights: 'Xarxa independent de guies locals',
+    rights: 'Tots els drets reservats',
     form: {
       title: 'Prepara la teva consulta',
       service: 'Servei',
