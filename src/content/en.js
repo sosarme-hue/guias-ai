@@ -68,7 +68,7 @@ export default {
     eivissa: 'Harbour & Dalt Vila', sitges: 'Beaches & culture', vilanova: 'Markets & food',
     santcugat: 'Monastery & shops', castelldefels: 'Castle & coast', santperederibes: 'Heritage & nature',
     garraf: 'Six towns',
-  cadaques: 'Sea & whitewashed houses', vilafranca: 'Castells & wine', salou: 'Beaches & PortAventura', calafell: 'Sea & castle',
+  cadaques: 'Sea & whitewashed houses', vilafranca: 'Castells & wine', salou: 'Beaches & PortAventura', calafell: 'Sea & castle', cambrils: 'Harbour & good food',
   },
   guideAlt: {
     eivissa: 'Dalt Vila walls above Eivissa harbour',
@@ -82,12 +82,13 @@ export default {
     vilafranca: 'Human towers in front of Vilafranca del Penedès town hall',
     salou: 'Platja Llarga among the pines at Cap de Salou',
     calafell: 'Calafell beach and seafront promenade',
+    cambrils: 'Cambrils harbour with fishing boats and the Torre del Port',
   },
 
   home: {
     seo: {
       title: 'Web design and advertising in local guides | Guias.ai',
-      desc: 'Discover eleven guides to Catalonia and Ibiza. List your business or get a website in three languages and local promotion.',
+      desc: 'Discover twelve guides to Catalonia and Ibiza. List your business or get a website in three languages and local promotion.',
     },
     eyebrow: 'Catalonia & Ibiza',
     h1: 'Web design and<br>advertising in<br><em>local guides.</em>',
@@ -144,7 +145,7 @@ export default {
 
   pages: {
     guides: {
-      seo: { title: 'Local guides to Catalonia and Ibiza | Guias.ai', desc: 'Nine live guides and six coming soon. Find the guide to your destination and browse shops, places, events and services.' },
+      seo: { title: 'Local guides to Catalonia and Ibiza | Guias.ai', desc: 'Twelve live guides and four coming soon. Find the guide to your destination and browse shops, places, events and services.' },
       h1: 'Local guides to Catalonia and Ibiza',
       intro: 'Each guide has its own website with information on shops, places, events and services in its destination. Pick yours and open the guide.',
       liveTitle: 'Live guides',
