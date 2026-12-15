@@ -68,7 +68,7 @@ export default {
     eivissa: 'Port i Dalt Vila', sitges: 'Platges i cultura', vilanova: 'Mercats i gastronomia',
     santcugat: 'Monestir i comerç', castelldefels: 'Castell i litoral', santperederibes: 'Patrimoni i natura',
     garraf: 'Sis municipis',
-  cadaques: 'Mar i cases blanques', vilafranca: 'Castells i vi', salou: 'Platges i PortAventura', calafell: 'Mar i castell', cambrils: 'Port i bona taula',
+  cadaques: 'Mar i cases blanques', vilafranca: 'Castells i vi', salou: 'Platges i PortAventura', calafell: 'Mar i castell', cambrils: 'Port i bona taula', maresme: 'Trenta municipis',
   },
   guideAlt: {
     eivissa: 'Muralles de Dalt Vila sobre el port d’Eivissa',
@@ -83,6 +83,7 @@ export default {
     salou: 'La Platja Llarga, entre pins, al Cap de Salou',
     calafell: 'La platja de Calafell amb el passeig marítim',
     cambrils: 'El Port de Cambrils amb les barques de pesca i la Torre del Port',
+    maresme: 'La costa de Sant Pol de Mar, al Maresme, amb el poble arran de mar',
   },
 
   home: {

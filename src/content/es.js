@@ -68,7 +68,7 @@ export default {
     eivissa: 'Puerto y Dalt Vila', sitges: 'Playas y cultura', vilanova: 'Mercados y gastronomía',
     santcugat: 'Monasterio y comercio', castelldefels: 'Castillo y litoral', santperederibes: 'Patrimonio y naturaleza',
     garraf: 'Seis municipios',
-  cadaques: 'Mar y casas blancas', vilafranca: 'Castells y vino', salou: 'Playas y PortAventura', calafell: 'Mar y castillo', cambrils: 'Puerto y buena mesa',
+  cadaques: 'Mar y casas blancas', vilafranca: 'Castells y vino', salou: 'Playas y PortAventura', calafell: 'Mar y castillo', cambrils: 'Puerto y buena mesa', maresme: 'Treinta municipios',
   },
   guideAlt: {
     eivissa: 'Murallas de Dalt Vila sobre el puerto de Eivissa',
@@ -83,6 +83,7 @@ export default {
     salou: 'La Platja Llarga, entre pinos, en el Cap de Salou',
     calafell: 'La playa de Calafell con el paseo marítimo',
     cambrils: 'El Port de Cambrils con las barcas de pesca y la Torre del Port',
+    maresme: 'La costa de Sant Pol de Mar, en el Maresme, con el pueblo junto al mar',
   },
 
   home: {

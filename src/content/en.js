@@ -68,7 +68,7 @@ export default {
     eivissa: 'Harbour & Dalt Vila', sitges: 'Beaches & culture', vilanova: 'Markets & food',
     santcugat: 'Monastery & shops', castelldefels: 'Castle & coast', santperederibes: 'Heritage & nature',
     garraf: 'Six towns',
-  cadaques: 'Sea & whitewashed houses', vilafranca: 'Castells & wine', salou: 'Beaches & PortAventura', calafell: 'Sea & castle', cambrils: 'Harbour & good food',
+  cadaques: 'Sea & whitewashed houses', vilafranca: 'Castells & wine', salou: 'Beaches & PortAventura', calafell: 'Sea & castle', cambrils: 'Harbour & good food', maresme: 'Thirty towns',
   },
   guideAlt: {
     eivissa: 'Dalt Vila walls above Eivissa harbour',
@@ -83,6 +83,7 @@ export default {
     salou: 'Platja Llarga among the pines at Cap de Salou',
     calafell: 'Calafell beach and seafront promenade',
     cambrils: 'Cambrils harbour with fishing boats and the Torre del Port',
+    maresme: 'The Sant Pol de Mar coastline in the Maresme, with the village by the sea',
   },
 
   home: {
