@@ -89,7 +89,7 @@ export default {
   home: {
     seo: {
       title: 'Diseño web y publicidad en guías locales | Guias.ai',
-      desc: 'Descubre doce guías de Cataluña e Ibiza. Añade tu negocio o solicita una web en tres idiomas y promoción local.',
+      desc: 'descubre trece guías de Cataluña e Ibiza. Añade tu negocio o solicita una web en tres idiomas y promoción local.',
     },
     eyebrow: 'Cataluña e Ibiza',
     h1: 'Diseño web y<br>publicidad en<br><em>guías locales.</em>',
@@ -100,7 +100,7 @@ export default {
     dirEyebrow: 'La red de Guias.ai',
     dirTitle: '¿Adónde vamos?',
     missing: '¿Tu negocio aún no aparece?',
-    garrafNote: 'Garraf es una guía comarcal que recorre seis municipios.',
+    garrafNote: 'Garraf y Maresme son guías comarcales: Garraf recorre seis municipios y Maresme, treinta.',
     servEyebrow: 'Servicios para empresas',
     servTitle: 'De la búsqueda a la <em>reserva.</em>',
     stepsTitle: 'Cómo trabajamos',
@@ -146,7 +146,7 @@ export default {
 
   pages: {
     guides: {
-      seo: { title: 'Guías locales de Cataluña e Ibiza | Guias.ai', desc: 'Doce guías activas y cuatro en preparación. Encuentra la guía de tu destino y consulta comercios, lugares, agenda y servicios.' },
+      seo: { title: 'Guías locales de Cataluña e Ibiza | Guias.ai', desc: 'Trece guías activas y cuatro en preparación. Encuentra la guía de tu destino y consulta comercios, lugares, agenda y servicios.' },
       h1: 'Guías locales de Cataluña e Ibiza',
       intro: 'Cada guía tiene su propia web, con información sobre comercios, lugares, agenda y servicios de su destino. Elige la tuya y abre la guía.',
       liveTitle: 'Guías activas',

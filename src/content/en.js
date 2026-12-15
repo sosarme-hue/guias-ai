@@ -89,7 +89,7 @@ export default {
   home: {
     seo: {
       title: 'Web design and advertising in local guides | Guias.ai',
-      desc: 'Discover twelve guides to Catalonia and Ibiza. List your business or get a website in three languages and local promotion.',
+      desc: 'Discover thirteen guides to Catalonia and Ibiza. List your business or get a website in three languages and local promotion.',
     },
     eyebrow: 'Catalonia & Ibiza',
     h1: 'Web design and<br>advertising in<br><em>local guides.</em>',
@@ -100,7 +100,7 @@ export default {
     dirEyebrow: 'The Guias.ai network',
     dirTitle: 'Where to next?',
     missing: 'Business not listed yet?',
-    garrafNote: 'Garraf is a regional guide covering six towns.',
+    garrafNote: 'Garraf and Maresme are regional guides: Garraf covers six towns and Maresme thirty.',
     servEyebrow: 'Business services',
     servTitle: 'From search to <em>booking.</em>',
     stepsTitle: 'How we work',
@@ -146,7 +146,7 @@ export default {
 
   pages: {
     guides: {
-      seo: { title: 'Local guides to Catalonia and Ibiza | Guias.ai', desc: 'Twelve live guides and four coming soon. Find the guide to your destination and browse shops, places, events and services.' },
+      seo: { title: 'Local guides to Catalonia and Ibiza | Guias.ai', desc: 'Thirteen live guides and four coming soon. Find the guide to your destination and browse shops, places, events and services.' },
       h1: 'Local guides to Catalonia and Ibiza',
       intro: 'Each guide has its own website with information on shops, places, events and services in its destination. Pick yours and open the guide.',
       liveTitle: 'Live guides',

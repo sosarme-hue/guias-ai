@@ -89,7 +89,7 @@ export default {
   home: {
     seo: {
       title: 'Disseny web i publicitat en guies locals | Guias.ai',
-      desc: 'Descobreix dotze guies de Catalunya i Eivissa. Afegeix el teu negoci o demana un web en tres idiomes i promoció local.',
+      desc: 'Descobreix tretze guies de Catalunya i Eivissa. Afegeix el teu negoci o demana un web en tres idiomes i promoció local.',
     },
     eyebrow: 'Catalunya i Eivissa',
     h1: 'Disseny web i<br>publicitat en<br><em>guies locals.</em>',
@@ -100,7 +100,7 @@ export default {
     dirEyebrow: 'La xarxa de Guias.ai',
     dirTitle: 'On anem?',
     missing: 'El teu negoci encara no hi surt?',
-    garrafNote: 'Garraf és una guia comarcal que recorre sis municipis.',
+    garrafNote: 'Garraf i Maresme són guies comarcals: Garraf recorre sis municipis i Maresme, trenta.',
     servEyebrow: 'Serveis per a empreses',
     servTitle: 'De la cerca a la <em>reserva.</em>',
     stepsTitle: 'Com treballem',
@@ -146,7 +146,7 @@ export default {
 
   pages: {
     guides: {
-      seo: { title: 'Guies locals de Catalunya i Eivissa | Guias.ai', desc: 'Dotze guies actives i quatre en preparació. Troba la guia de la teva destinació i consulta comerços, llocs, agenda i serveis.' },
+      seo: { title: 'Guies locals de Catalunya i Eivissa | Guias.ai', desc: 'Tretze guies actives i quatre en preparació. Troba la guia de la teva destinació i consulta comerços, llocs, agenda i serveis.' },
       h1: 'Guies locals de Catalunya i Eivissa',
       intro: 'Cada guia té el seu propi web, amb informació sobre comerços, llocs, agenda i serveis de la seva destinació. Tria la teva i obre la guia.',
       liveTitle: 'Guies actives',
