@@ -1,3 +1,18 @@
 User-agent: *
 Allow: /
+
 Sitemap: https://guias.ai/sitemap.xml
+Sitemap: https://guias.ai/sitemap-paginas.xml
+Sitemap: https://eivissa.si/wp-sitemap.xml
+Sitemap: https://sitges.si/wp-sitemap.xml
+Sitemap: https://vilanova.si/wp-sitemap.xml
+Sitemap: https://santcugat.si/wp-sitemap.xml
+Sitemap: https://castelldefels.si/wp-sitemap.xml
+Sitemap: https://santperederibes.si/wp-sitemap.xml
+Sitemap: https://garraf.si/wp-sitemap.xml
+Sitemap: https://cadaques.si/wp-sitemap.xml
+Sitemap: https://vilafranca.si/sitemap.xml
+Sitemap: https://salou.si/sitemap.xml
+Sitemap: https://calafell.si/sitemap.xml
+Sitemap: https://cambrils.si/sitemap.xml
+Sitemap: https://maresme.si/sitemap.xml
