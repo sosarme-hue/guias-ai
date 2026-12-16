@@ -25,23 +25,25 @@ export const PRICES = {
   ads: null, multiTown: null, seo: null, ai: null, ecommerce: null, social: null, hosting: null,
 };
 
-// 18 guías: 14 activas (Penedès desde el 16/12/2026, pedido por Alex); antes 17 guías: 13 activas (Maresme desde el 15/12/2026, pedido por Alex); antes 16 guías: 12 activas y 4 en preparación (Salou y Calafell activas desde el 14/12/2026; Cambrils desde el 15/12/2026, pedido por Alex).
+// 19 guías: 15 activas (Gavà Mar desde el 16/12/2026, pedido por Alex); antes 18 guías: 14 activas (Penedès desde el 16/12/2026, pedido por Alex); antes 17 guías: 13 activas (Maresme desde el 15/12/2026, pedido por Alex); antes 16 guías: 12 activas y 4 en preparación (Salou y Calafell activas desde el 14/12/2026; Cambrils desde el 15/12/2026, pedido por Alex).
+// sitemap: archivo de sitemap de cada guía activa (WordPress usa wp-sitemap.xml). guias.ai lo enlaza en su sitemap.xml y robots.txt para que Google encuentre todas las guías (16/12/2026).
 // photo: archivo en assets/img. addPath: alta local en cada guía.
 export const GUIDES = [
-  { id: 'eivissa', domain: 'eivissa.si', name: 'Eivissa', alias: 'Ibiza', status: 'live', photo: 'eivissa.webp', key: 'eivissa' },
-  { id: 'sitges', domain: 'sitges.si', name: 'Sitges', status: 'live', photo: 'sitges.webp', key: 'sitges' },
-  { id: 'vilanova', domain: 'vilanova.si', name: 'Vilanova i la Geltrú', status: 'live', photo: 'vilanova.webp', key: 'vilanova' },
-  { id: 'santcugat', domain: 'santcugat.si', name: 'Sant Cugat del Vallès', status: 'live', photo: 'santcugat.webp', key: 'santcugat' },
-  { id: 'castelldefels', domain: 'castelldefels.si', name: 'Castelldefels', status: 'live', photo: 'castelldefels.webp', key: 'castelldefels' },
-  { id: 'santperederibes', domain: 'santperederibes.si', name: 'Sant Pere de Ribes', status: 'live', photo: 'santperederibes.webp', key: 'santperederibes' },
-  { id: 'garraf', domain: 'garraf.si', name: 'Garraf', regional: true, status: 'live', photo: 'garraf.webp', key: 'garraf' },
-  { id: 'cadaques', domain: 'cadaques.si', name: 'Cadaqués', status: 'live', photo: 'cadaques.webp', key: 'cadaques' },
-  { id: 'vilafranca', domain: 'vilafranca.si', name: 'Vilafranca del Penedès', alias: 'Vilafranca', status: 'live', photo: 'vilafranca.webp', key: 'vilafranca' },
-  { id: 'salou', domain: 'salou.si', name: 'Salou', alias: 'La Pineda Vila-seca', status: 'live', photo: 'salou.webp', key: 'salou' },
-  { id: 'calafell', domain: 'calafell.si', name: 'Calafell', alias: 'Segur de Calafell', status: 'live', photo: 'calafell.webp', key: 'calafell' },
-  { id: 'cambrils', domain: 'cambrils.si', name: 'Cambrils', alias: 'Vilafortuny', status: 'live', photo: 'cambrils.webp', key: 'cambrils' },
-  { id: 'maresme', domain: 'maresme.si', name: 'Maresme', alias: 'Mataró Calella Sant Pol de Mar Arenys', regional: true, status: 'live', photo: 'maresme.webp', key: 'maresme' },
-  { id: 'penedes', domain: 'penedes.si', name: 'Penedès', alias: 'Alt Penedès Baix Penedès Sant Sadurní d’Anoia El Vendrell Subirats', regional: true, status: 'live', photo: 'penedes.webp', key: 'penedes' },
+  { id: 'eivissa', domain: 'eivissa.si', sitemap: 'wp-sitemap.xml', name: 'Eivissa', alias: 'Ibiza', status: 'live', photo: 'eivissa.webp', key: 'eivissa' },
+  { id: 'sitges', domain: 'sitges.si', sitemap: 'wp-sitemap.xml', name: 'Sitges', status: 'live', photo: 'sitges.webp', key: 'sitges' },
+  { id: 'vilanova', domain: 'vilanova.si', sitemap: 'wp-sitemap.xml', name: 'Vilanova i la Geltrú', status: 'live', photo: 'vilanova.webp', key: 'vilanova' },
+  { id: 'santcugat', domain: 'santcugat.si', sitemap: 'wp-sitemap.xml', name: 'Sant Cugat del Vallès', status: 'live', photo: 'santcugat.webp', key: 'santcugat' },
+  { id: 'castelldefels', domain: 'castelldefels.si', sitemap: 'wp-sitemap.xml', name: 'Castelldefels', status: 'live', photo: 'castelldefels.webp', key: 'castelldefels' },
+  { id: 'santperederibes', domain: 'santperederibes.si', sitemap: 'wp-sitemap.xml', name: 'Sant Pere de Ribes', status: 'live', photo: 'santperederibes.webp', key: 'santperederibes' },
+  { id: 'garraf', domain: 'garraf.si', sitemap: 'wp-sitemap.xml', name: 'Garraf', regional: true, status: 'live', photo: 'garraf.webp', key: 'garraf' },
+  { id: 'cadaques', domain: 'cadaques.si', sitemap: 'wp-sitemap.xml', name: 'Cadaqués', status: 'live', photo: 'cadaques.webp', key: 'cadaques' },
+  { id: 'vilafranca', domain: 'vilafranca.si', sitemap: 'sitemap.xml', name: 'Vilafranca del Penedès', alias: 'Vilafranca', status: 'live', photo: 'vilafranca.webp', key: 'vilafranca' },
+  { id: 'salou', domain: 'salou.si', sitemap: 'sitemap.xml', name: 'Salou', alias: 'La Pineda Vila-seca', status: 'live', photo: 'salou.webp', key: 'salou' },
+  { id: 'calafell', domain: 'calafell.si', sitemap: 'sitemap.xml', name: 'Calafell', alias: 'Segur de Calafell', status: 'live', photo: 'calafell.webp', key: 'calafell' },
+  { id: 'cambrils', domain: 'cambrils.si', sitemap: 'sitemap.xml', name: 'Cambrils', alias: 'Vilafortuny', status: 'live', photo: 'cambrils.webp', key: 'cambrils' },
+  { id: 'maresme', domain: 'maresme.si', sitemap: 'sitemap.xml', name: 'Maresme', alias: 'Mataró Calella Sant Pol de Mar Arenys', regional: true, status: 'live', photo: 'maresme.webp', key: 'maresme' },
+  { id: 'penedes', domain: 'penedes.si', sitemap: 'sitemap.xml', name: 'Penedès', alias: 'Alt Penedès Baix Penedès Sant Sadurní d’Anoia El Vendrell Subirats', regional: true, status: 'live', photo: 'penedes.webp', key: 'penedes' },
+  { id: 'gavamar', domain: 'gavamar.si', sitemap: 'sitemap.xml', name: 'Gavà Mar', alias: 'Gavà', status: 'live', photo: 'gavamar.webp', key: 'gavamar' },
   { id: 'girona', domain: 'girona.si', name: 'Girona', alias: 'Gerona', status: 'soon' },
   { id: 'tarragona', domain: 'tarragona.si', name: 'Tarragona', status: 'soon' },
   { id: 'badalona', domain: 'badalona.si', name: 'Badalona', status: 'soon' },

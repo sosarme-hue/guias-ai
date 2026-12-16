@@ -252,8 +252,13 @@ for (const lang of SITE.langs) {
 }
 fs.writeFileSync(OUT + '/404.html', notFound());
 fs.cpSync('assets', OUT + '/assets', { recursive: true });
-fs.writeFileSync(OUT + '/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>${SITE.url}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
-fs.writeFileSync(OUT + '/robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE.url}/sitemap.xml\n`);
+// Sitemaps (16/12/2026, pedido por Alex): sitemap.xml es un índice con las páginas de guias.ai y el sitemap de cada guía activa,
+// para que Google encuentre todas las guías. robots.txt también enumera cada sitemap.
+const guideSitemaps = GUIDES.filter(g => g.status === 'live' && g.sitemap).map(g => `https://${g.domain}/${g.sitemap}`);
+const today = new Date().toISOString().slice(0, 10);
+fs.writeFileSync(OUT + '/sitemap-paginas.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>${SITE.url}${u}</loc><lastmod>${today}</lastmod></url>`).join('\n')}\n</urlset>\n`);
+fs.writeFileSync(OUT + '/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[`${SITE.url}/sitemap-paginas.xml`, ...guideSitemaps].map(u => `<sitemap><loc>${u}</loc><lastmod>${today}</lastmod></sitemap>`).join('\n')}\n</sitemapindex>\n`);
+fs.writeFileSync(OUT + '/robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE.url}/sitemap.xml\nSitemap: ${SITE.url}/sitemap-paginas.xml\n${guideSitemaps.map(u => `Sitemap: ${u}`).join('\n')}\n`);
 // La portada castellana vive solo en /es/. La raíz redirige (301 en Apache; meta refresh en local).
 fs.writeFileSync(OUT + '/index.html', `<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Guias.ai</title><meta name="robots" content="noindex"><link rel="canonical" href="${SITE.url}/es/"><meta http-equiv="refresh" content="0; url=/es/"></head><body><a href="/es/">Guias.ai</a></body></html>`);
 fs.writeFileSync(OUT + '/.htaccess', `DirectoryIndex index.html

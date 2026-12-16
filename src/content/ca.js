@@ -68,7 +68,7 @@ export default {
     eivissa: 'Port i Dalt Vila', sitges: 'Platges i cultura', vilanova: 'Mercats i gastronomia',
     santcugat: 'Monestir i comerç', castelldefels: 'Castell i litoral', santperederibes: 'Patrimoni i natura',
     garraf: 'Sis municipis',
-  cadaques: 'Mar i cases blanques', vilafranca: 'Castells i vi', salou: 'Platges i PortAventura', calafell: 'Mar i castell', cambrils: 'Port i bona taula', maresme: 'Trenta municipis', penedes: 'Quaranta-un municipis',
+  cadaques: 'Mar i cases blanques', vilafranca: 'Castells i vi', salou: 'Platges i PortAventura', calafell: 'Mar i castell', cambrils: 'Port i bona taula', maresme: 'Trenta municipis', penedes: 'Quaranta-un municipis', gavamar: 'Platja, dunes i pins',
   },
   guideAlt: {
     eivissa: 'Muralles de Dalt Vila sobre el port d’Eivissa',
@@ -85,12 +85,13 @@ export default {
     cambrils: 'El Port de Cambrils amb les barques de pesca i la Torre del Port',
     maresme: 'La costa de Sant Pol de Mar, al Maresme, amb el poble arran de mar',
     penedes: 'Vinyes i el castell de Subirats, a l’Alt Penedès',
+    gavamar: 'Passera de fusta entre les dunes de la platja de Gavà Mar',
   },
 
   home: {
     seo: {
       title: 'Disseny web i publicitat en guies locals | Guias.ai',
-      desc: 'Descobreix catorze guies de Catalunya i Eivissa. Afegeix el teu negoci o demana un web en tres idiomes i promoció local.',
+      desc: 'Descobreix quinze guies de Catalunya i Eivissa. Afegeix el teu negoci o demana un web en tres idiomes i promoció local.',
     },
     eyebrow: 'Catalunya i Eivissa',
     h1: 'Disseny web i<br>publicitat en<br><em>guies locals.</em>',
