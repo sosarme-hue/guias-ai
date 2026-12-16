@@ -16,3 +16,5 @@ Sitemap: https://salou.si/sitemap.xml
 Sitemap: https://calafell.si/sitemap.xml
 Sitemap: https://cambrils.si/sitemap.xml
 Sitemap: https://maresme.si/sitemap.xml
+Sitemap: https://penedes.si/sitemap.xml
+Sitemap: https://gavamar.si/sitemap.xml
