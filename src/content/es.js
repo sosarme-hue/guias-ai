@@ -68,7 +68,7 @@ export default {
     eivissa: 'Puerto y Dalt Vila', sitges: 'Playas y cultura', vilanova: 'Mercados y gastronomía',
     santcugat: 'Monasterio y comercio', castelldefels: 'Castillo y litoral', santperederibes: 'Patrimonio y naturaleza',
     garraf: 'Seis municipios',
-  cadaques: 'Mar y casas blancas', vilafranca: 'Castells y vino', salou: 'Playas y PortAventura', calafell: 'Mar y castillo', cambrils: 'Puerto y buena mesa', maresme: 'Treinta municipios',
+  cadaques: 'Mar y casas blancas', vilafranca: 'Castells y vino', salou: 'Playas y PortAventura', calafell: 'Mar y castillo', cambrils: 'Puerto y buena mesa', maresme: 'Treinta municipios', penedes: 'Cuarenta y un municipios',
   },
   guideAlt: {
     eivissa: 'Murallas de Dalt Vila sobre el puerto de Eivissa',
@@ -84,12 +84,13 @@ export default {
     calafell: 'La playa de Calafell con el paseo marítimo',
     cambrils: 'El Port de Cambrils con las barcas de pesca y la Torre del Port',
     maresme: 'La costa de Sant Pol de Mar, en el Maresme, con el pueblo junto al mar',
+    penedes: 'Viñedos y el castillo de Subirats, en el Alt Penedès',
   },
 
   home: {
     seo: {
       title: 'Diseño web y publicidad en guías locales | Guias.ai',
-      desc: 'descubre trece guías de Cataluña e Ibiza. Añade tu negocio o solicita una web en tres idiomas y promoción local.',
+      desc: 'Descubre catorce guías de Cataluña e Ibiza. Añade tu negocio o solicita una web en tres idiomas y promoción local.',
     },
     eyebrow: 'Cataluña e Ibiza',
     h1: 'Diseño web y<br>publicidad en<br><em>guías locales.</em>',
@@ -100,7 +101,7 @@ export default {
     dirEyebrow: 'La red de Guias.ai',
     dirTitle: '¿Adónde vamos?',
     missing: '¿Tu negocio aún no aparece?',
-    garrafNote: 'Garraf y Maresme son guías comarcales: Garraf recorre seis municipios y Maresme, treinta.',
+    garrafNote: 'Garraf, Maresme y Penedès son guías comarcales: Garraf recorre seis municipios; Maresme, treinta, y Penedès, cuarenta y uno.',
     servEyebrow: 'Servicios para empresas',
     servTitle: 'De la búsqueda a la <em>reserva.</em>',
     stepsTitle: 'Cómo trabajamos',
@@ -146,7 +147,7 @@ export default {
 
   pages: {
     guides: {
-      seo: { title: 'Guías locales de Cataluña e Ibiza | Guias.ai', desc: 'Trece guías activas y cuatro en preparación. Encuentra la guía de tu destino y consulta comercios, lugares, agenda y servicios.' },
+      seo: { title: 'Guías locales de Cataluña e Ibiza | Guias.ai', desc: 'Catorce guías activas y cuatro en preparación. Encuentra la guía de tu destino y consulta comercios, lugares, agenda y servicios.' },
       h1: 'Guías locales de Cataluña e Ibiza',
       intro: 'Cada guía tiene su propia web, con información sobre comercios, lugares, agenda y servicios de su destino. Elige la tuya y abre la guía.',
       liveTitle: 'Guías activas',

@@ -25,7 +25,7 @@ export const PRICES = {
   ads: null, multiTown: null, seo: null, ai: null, ecommerce: null, social: null, hosting: null,
 };
 
-// 17 guías: 13 activas (Maresme desde el 15/12/2026, pedido por Alex); antes 16 guías: 12 activas y 4 en preparación (Salou y Calafell activas desde el 14/12/2026; Cambrils desde el 15/12/2026, pedido por Alex).
+// 18 guías: 14 activas (Penedès desde el 16/12/2026, pedido por Alex); antes 17 guías: 13 activas (Maresme desde el 15/12/2026, pedido por Alex); antes 16 guías: 12 activas y 4 en preparación (Salou y Calafell activas desde el 14/12/2026; Cambrils desde el 15/12/2026, pedido por Alex).
 // photo: archivo en assets/img. addPath: alta local en cada guía.
 export const GUIDES = [
   { id: 'eivissa', domain: 'eivissa.si', name: 'Eivissa', alias: 'Ibiza', status: 'live', photo: 'eivissa.webp', key: 'eivissa' },
@@ -41,6 +41,7 @@ export const GUIDES = [
   { id: 'calafell', domain: 'calafell.si', name: 'Calafell', alias: 'Segur de Calafell', status: 'live', photo: 'calafell.webp', key: 'calafell' },
   { id: 'cambrils', domain: 'cambrils.si', name: 'Cambrils', alias: 'Vilafortuny', status: 'live', photo: 'cambrils.webp', key: 'cambrils' },
   { id: 'maresme', domain: 'maresme.si', name: 'Maresme', alias: 'Mataró Calella Sant Pol de Mar Arenys', regional: true, status: 'live', photo: 'maresme.webp', key: 'maresme' },
+  { id: 'penedes', domain: 'penedes.si', name: 'Penedès', alias: 'Alt Penedès Baix Penedès Sant Sadurní d’Anoia El Vendrell Subirats', regional: true, status: 'live', photo: 'penedes.webp', key: 'penedes' },
   { id: 'girona', domain: 'girona.si', name: 'Girona', alias: 'Gerona', status: 'soon' },
   { id: 'tarragona', domain: 'tarragona.si', name: 'Tarragona', status: 'soon' },
   { id: 'badalona', domain: 'badalona.si', name: 'Badalona', status: 'soon' },
