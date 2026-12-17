@@ -132,6 +132,7 @@ function home(lang) {
 <div class="mosaic" aria-label="${h.mosaicLabel}"><div class="works">${mosaic}</div></div></div></section>
 <section class="block white" id="directorio"><div class="wrap"><div class="ey">${h.dirEyebrow}</div><div class="bar heading"><h2>${h.dirTitle}</h2>${searchBox(lang)}</div>${tiles(lang)}
 <p class="note">${h.garrafNote}</p><div class="row">${h.missing} <button type="button" class="link" data-open="list" data-ev="listing_start">${u.add} →</button></div></div></section>
+<section class="block wrap anim-sec" id="como-funciona"><div class="ey">${h.animEyebrow}</div><h2>${h.animTitle}</h2><p class="lead">${h.animText}</p><div class="animframe"><iframe src="/assets/anim/${lang}.html" title="${h.animFrameTitle}" loading="lazy"></iframe></div><p class="row"><a class="btn" href="${path('contact', lang, '#consulta')}">${u.ask} →</a></p></section>
 <section class="dark block" id="servicios"><div class="wrap"><div class="ey">${h.servEyebrow}</div><h2>${h.servTitle}</h2>${serviceCards(lang)}</div></section>
 <section class="white block"><div class="wrap"><h2>${h.stepsTitle}</h2><ol class="steps">${h.steps.map(([a, b], i) => `<li><span aria-hidden="true">0${i + 1}</span><h3>${a}</h3><p>${b}</p></li>`).join('')}</ol></div></section>
 <section id="tarifas" class="block wrap"><div class="ey">${h.priceEyebrow}</div><h2>${h.priceTitle}</h2>${planCards(lang)}<p><small>${h.priceNote}</small> <a class="link" href="${path('ads', lang)}">${h.adsLink} →</a></p></section>
