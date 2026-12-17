@@ -68,7 +68,7 @@ export default {
     eivissa: 'Harbour & Dalt Vila', sitges: 'Beaches & culture', vilanova: 'Markets & food',
     santcugat: 'Monastery & shops', castelldefels: 'Castle & coast', santperederibes: 'Heritage & nature',
     garraf: 'Six towns',
-  cadaques: 'Sea & whitewashed houses', vilafranca: 'Castells & wine', salou: 'Beaches & PortAventura', calafell: 'Sea & castle', cambrils: 'Harbour & good food', maresme: 'Thirty towns', penedes: 'Forty-one towns',
+  cadaques: 'Sea & whitewashed houses', vilafranca: 'Castells & wine', salou: 'Beaches & PortAventura', calafell: 'Sea & castle', cambrils: 'Harbour & good food', maresme: 'Thirty towns', penedes: 'Forty-one towns', gavamar: 'Beach, dunes & pines', badalona: 'Sea & Roman town',
   },
   guideAlt: {
     eivissa: 'Dalt Vila walls above Eivissa harbour',
@@ -85,12 +85,14 @@ export default {
     cambrils: 'Cambrils harbour with fishing boats and the Torre del Port',
     maresme: 'The Sant Pol de Mar coastline in the Maresme, with the village by the sea',
     penedes: 'Vineyards and Subirats castle in the Alt Penedès',
+    gavamar: 'Wooden boardwalk through the dunes of Gavà Mar beach',
+    badalona: 'Badalona’s Pont del Petroli pier over the sea',
   },
 
   home: {
     seo: {
       title: 'Web design and advertising in local guides | Guias.ai',
-      desc: 'Discover fourteen guides to Catalonia and Ibiza. List your business or get a website in three languages and local promotion.',
+      desc: 'Discover sixteen guides to Catalonia and Ibiza. List your business or get a website in three languages and local promotion.',
     },
     eyebrow: 'Catalonia & Ibiza',
     h1: 'Web design and<br>advertising in<br><em>local guides.</em>',
@@ -147,7 +149,7 @@ export default {
 
   pages: {
     guides: {
-      seo: { title: 'Local guides to Catalonia and Ibiza | Guias.ai', desc: 'Fourteen live guides and four coming soon. Find the guide to your destination and browse shops, places, events and services.' },
+      seo: { title: 'Local guides to Catalonia and Ibiza | Guias.ai', desc: 'Sixteen live guides and three coming soon. Find the guide to your destination and browse shops, places, events and services.' },
       h1: 'Local guides to Catalonia and Ibiza',
       intro: 'Each guide has its own website with information on shops, places, events and services in its destination. Pick yours and open the guide.',
       liveTitle: 'Live guides',
