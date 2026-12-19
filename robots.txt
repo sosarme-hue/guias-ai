@@ -19,3 +19,4 @@ Sitemap: https://maresme.si/sitemap.xml
 Sitemap: https://penedes.si/sitemap.xml
 Sitemap: https://gavamar.si/sitemap.xml
 Sitemap: https://badalona.si/sitemap.xml
+Sitemap: https://girona.si/sitemap.xml
