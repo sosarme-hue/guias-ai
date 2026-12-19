@@ -68,7 +68,7 @@ export default {
     eivissa: 'Puerto y Dalt Vila', sitges: 'Playas y cultura', vilanova: 'Mercados y gastronomía',
     santcugat: 'Monasterio y comercio', castelldefels: 'Castillo y litoral', santperederibes: 'Patrimonio y naturaleza',
     garraf: 'Seis municipios',
-  cadaques: 'Mar y casas blancas', vilafranca: 'Castells y vino', salou: 'Playas y PortAventura', calafell: 'Mar y castillo', cambrils: 'Puerto y buena mesa', maresme: 'Treinta municipios', penedes: 'Cuarenta y un municipios', gavamar: 'Playa, dunas y pinos', badalona: 'Mar y ciudad romana',
+  cadaques: 'Mar y casas blancas', vilafranca: 'Castells y vino', salou: 'Playas y PortAventura', calafell: 'Mar y castillo', cambrils: 'Puerto y buena mesa', maresme: 'Treinta municipios', penedes: 'Cuarenta y un municipios', gavamar: 'Playa, dunas y pinos', badalona: 'Mar y ciudad romana', girona: 'Historia junto al Onyar',
   },
   guideAlt: {
     eivissa: 'Murallas de Dalt Vila sobre el puerto de Eivissa',
@@ -87,12 +87,13 @@ export default {
     penedes: 'Viñedos y el castillo de Subirats, en el Alt Penedès',
     gavamar: 'Pasarela de madera entre las dunas de la playa de Gavà Mar',
     badalona: 'El Pont del Petroli de Badalona sobre el mar',
+    girona: 'Las casas de colores del río Onyar, en Girona',
   },
 
   home: {
     seo: {
       title: 'Diseño web y publicidad en guías locales | Guias.ai',
-      desc: 'Descubre dieciséis guías de Cataluña e Ibiza. Añade tu negocio o solicita una web en tres idiomas y promoción local.',
+      desc: 'Descubre diecisiete guías de Cataluña e Ibiza. Añade tu negocio o solicita una web en tres idiomas y promoción local.',
     },
     eyebrow: 'Cataluña e Ibiza',
     h1: 'Diseño web y<br>publicidad en<br><em>guías locales.</em>',
@@ -153,7 +154,7 @@ export default {
 
   pages: {
     guides: {
-      seo: { title: 'Guías locales de Cataluña e Ibiza | Guias.ai', desc: 'Dieciséis guías activas y tres en preparación. Encuentra la guía de tu destino y consulta comercios, lugares, agenda y servicios.' },
+      seo: { title: 'Guías locales de Cataluña e Ibiza | Guias.ai', desc: 'Diecisiete guías activas y dos en preparación. Encuentra la guía de tu destino y consulta comercios, lugares, agenda y servicios.' },
       h1: 'Guías locales de Cataluña e Ibiza',
       intro: 'Cada guía tiene su propia web, con información sobre comercios, lugares, agenda y servicios de su destino. Elige la tuya y abre la guía.',
       liveTitle: 'Guías activas',
